@@ -1,0 +1,1 @@
+import{Ct as e,ft as t,jt as n}from"./useApi-CjPlw9QH.js";function r(r=1200){let i=n(null),a=n(r),o=null;return e(i,e=>{o&&=(o.disconnect(),null),e&&(a.value=e.clientWidth||r,window.ResizeObserver&&(o=new ResizeObserver(([e])=>{a.value=e.contentRect.width}),o.observe(e)))},{flush:`post`}),t(()=>o&&o.disconnect()),{el:i,width:a}}export{r as t};
